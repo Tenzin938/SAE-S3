@@ -1,0 +1,3 @@
+POST http://localhost:8000/api/auth/logout.php
+
+POST http://localhost:8000/api/auth/logout.php

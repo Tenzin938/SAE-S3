@@ -1,0 +1,7 @@
+POST http://localhost:8000/api/auth/login.php
+Content-Type: application/json
+
+{
+  "email": "claire.martin@marfans-asso.fr",
+  "mot_de_passe": "MartinClaire78"
+}
